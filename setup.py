@@ -24,7 +24,15 @@ setuptools.setup(
     install_requires=[
         'numpy',
         'scipy',
-        'torch',
+        'torch>=1.9.0',
         'torchvision',
+        'pytorch-lightning>=2.0.0',
+        'torchmetrics>=0.11.0',
     ],
+    extras_require={
+        'dev': [
+            'pytest>=7.0.0',
+            'pytest-cov>=4.0.0',
+        ],
+    },
 )
